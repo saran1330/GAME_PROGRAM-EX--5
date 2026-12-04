@@ -1,7 +1,7 @@
 # GAME_PROGRAM-EX--5
 # Making Player to collect the ammo and increase the bullet spawn count.
-## NAME: Shailesh S S
-## REG NO: 212225040397
+## NAME: SARAN RAJ M
+## REG NO: 212225240138
 # Aim
 
 To implement a gameplay feature where the player collects ammo pickups in the game world. Upon collecting ammo, the player's ammo count increases, enabling more bullet spawns (shots).
